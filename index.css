@@ -1,0 +1,123 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color:#ffffff;
+}
+.cabecalho{
+    background-color: #be2424;
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.cabecalho-container{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   width: 90%;
+   max-width: 1200px;
+   margin: 0 auto;
+}
+.logo{
+    font-size: 2.5rem;
+    font-weight:bold ;
+    font-family: sans-serif;
+ 
+}
+.menu-principal ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;  
+}
+.menu-principal a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 5px;
+    transition: background-color 0.3 ease;
+    padding: 10px 5px;
+}
+.menu-principal a:hover{
+    background-color: rgba(138, 50, 50, 0.651);
+}
+main{
+    background-color: rgba(97, 96, 96, 0.712);
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgb(0, 0, 0, 0.1);
+    text-align: center;
+}
+main h2{
+    font-size: 2.8rem;
+    color: #000000;
+    margin-bottom: 15;
+}
+main p{
+    font-size: 1.1rem;
+    color: rgb(0, 0, 0);
+    max-width: 800px;
+    margin: 0 auto 30px auto
+}
+.produtos-card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+.produtos-carde{
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(161, 92, 92, 0.1);
+    transition: transform 0.3 ease,box-shadow 0.3s ease ;
+    flex: 1 1 300px;
+}
+.galeria-produtos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.produtos-carde:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+ 
+}
+.produtos-overlay{
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.0));
+    color: rgb(0, 0, 0);
+    padding: 30px 15px 15px 15px;
+    text-align: center;
+}
+.produtos-overlayh3{
+    font-size: 1.3rem;
+    margin: 0 0 5px 0;
+    font-weight: 700px;
+}
+.produtos-overlay .preco{
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #000000;
+}
+footer{
+    background-color: #be2424;
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 0.9rem;
+ 
+}
+.pou{
+    color: rgb(255, 255, 255);
+}
